@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Amigo Secreto - Alura Latam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Amigo Secreto</h1>
+        <p>¡Ingresa los nombres de los participantes para el sorteo!</p>
+    </header>
+
+    <main>
+        <section class="participantes">
+            <div class="input-container">
+                <input type="text" id="nombre-participante" placeholder="Nombre del participante">
+                <button id="btn-anadir">Añadir</button>
+            </div>
+            
+            <ul id="lista-participantes">
+                </ul>
+        </section>
+
+        <section class="acciones">
+            <button id="btn-sortear">Sortear</button>
+        </section>
+
+        <section class="resultados">
+            <h2>Resultados del Sorteo</h2>
+            <div id="resultado-sorteo">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
